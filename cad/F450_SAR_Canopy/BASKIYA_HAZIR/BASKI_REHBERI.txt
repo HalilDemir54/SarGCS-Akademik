@@ -1,0 +1,36 @@
+﻿F450 SAR IHA - CIFT KATLI KANOPI 3B BASKI REHBERI
+=================================================
+
+1) SIMDI BASILACAK ANA PARCALAR (01_Kanopi_Ana_Parcalar/)
+   - F450_Base_Housing.STL  : Alt govde (Pixhawk 2.4.8 haznesi + 4 kose stok F450 vida cebi)
+     * Yonelim: Taban (Y=0) tablaya duz oturacak sekilde.
+     * Destek : Sadece 4 kose vida cebi ust koprusunde minimal agac (tree) destegi.
+   - F450_Pi5_Plate.STL     : Orta Raspberry Pi 5 rafi (58x49 mm M2.5 standoff'lar)
+     * Yonelim: Duz alt yuzey tablada, standoff'lar yukari bakacak sekilde.
+     * Destek : GEREKMEZ (%100 desteksiz).
+   - F450_Top_Canopy.STL    : Ust sekizgen kapak (7x yan sogutma yarigi + M8N GPS deligi)
+     * Yonelim: TERS CEVIR (duz tavan yuzeyi tablaya otursun).
+     * Destek : GEREKMEZ (%100 desteksiz, 45 derece pahli).
+
+   Onerilen Dilimleyici Ayarlari (PETG veya ASA):
+   - Katman yuksekligi : 0.20 mm
+   - Duvar (Perimetre) : 3-4 duvar
+   - Dolgu (Infill)    : %20-25 Gyroid
+
+   Ana Kanopi Vida Listesi:
+   - 8x Stok F450 kol vidasi (M2.5 / M3) -> Alt govde -> F450 ust plaka
+   - 4x M3x8 vida                        -> Pi 5 rafi -> Alt govde ust omuzlari
+   - 4x M2.5x6 vida                      -> Raspberry Pi 5 -> Raf standoff'lari
+   - 4x M3x6 vida                        -> Ust kanopi -> Alt govde 4 kilit kulakcigi
+
+2) SONRA BASILACAK KAMERA PARCALARI (02_Kamera_PiCamV3_Wide_Sonra/)
+   - F450_CamV3_Isolator_Backplate.STL : Govde on duvarina (4x M3) baglanan arka plaka
+   - F450_CamV3_Tilt_Yoke.STL          : Silikon damper toplari uzerindeki izole egim catali
+   - F450_CamV3_Wide_Housing.STL       : Pi Cam V3 Wide (120 deg FOV) on koruyucu kasa
+   - F450_CamV3_Back_Cover.STL         : Kamera arka kapagi (CSI kablo yarikli)
+
+   Kamera Ek Hirdavat Listesi:
+   - 4x 6 mm boyunlu yumusak silikon titresim damper topu (Shore 30A-40A)
+   - 4x M3x8 vida (arka plaka -> govde on yuzu)
+   - 2x M3x8 vida + somun (egim/tilt kilidi)
+   - 4x M2x5 vida (Pi Cam V3 Wide PCB + arka kapak)

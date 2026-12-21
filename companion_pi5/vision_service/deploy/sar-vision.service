@@ -1,0 +1,16 @@
+[Unit]
+Description=SAR-Pi5 Vision, YOLO11 Geolocation and Store-and-Forward Service
+After=network-online.target sar-mav-bridge.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/drone/companion_pi5/vision_service
+ExecStart=/home/pi/drone/companion_pi5/vision_service/.venv/bin/python -m sar_vision.main --config config/sar_vision.json
+Restart=always
+RestartSec=3
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target

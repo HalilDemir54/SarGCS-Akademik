@@ -1,0 +1,43 @@
+{
+  "gcs_host": "192.168.1.100",
+  "gcs_hosts": [
+    "192.168.1.100",
+    "100.64.0.10"
+  ],
+  "gcs_port": 14560,
+  "mavlink_udp_host": "127.0.0.1",
+  "mavlink_udp_port": 14540,
+  "db_path": "data/pi5_vision_queue.sqlite",
+  "camera_backend": "picamera2",
+  "camera_source": 0,
+  "width": 1280,
+  "height": 720,
+  "hfov_deg": 102.0,
+  "vfov_deg": 67.0,
+  "jpeg_quality": 82,
+  "detector_backend": "yolo11",
+  "model_name": "yolo11n.pt",
+  "conf_threshold": 0.45,
+  "min_consecutive_frames": 3,
+  "dedup_radius_m": 5.0,
+  "geo_mode": "attitude_compensated",
+  "mjpeg_enabled": true,
+  "mjpeg_port": 8080,
+  "mjpeg_max_fps": 25.0,
+  "mjpeg_min_fps": 6.0,
+  "mjpeg_jpeg_quality": 75,
+  "mjpeg_min_quality": 45,
+  "mjpeg_adaptive": true,
+  "camera_mount": {
+    "pitch_deg": -75.0,
+    "roll_deg": 0.0,
+    "yaw_deg": 0.0,
+    "frame": "body_fixed"
+  },
+  "fallback_pose": {
+    "lat_deg": 40.905125,
+    "lon_deg": 29.277744,
+    "rel_alt_m": 25.0,
+    "yaw_deg": 0.0
+  }
+}

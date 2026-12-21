@@ -1,0 +1,32 @@
+﻿F450 SAR KANOPI - PLA+ ELASTIK HESAP HASSASIYETLI VIDASIZ PIM SETI (FINAL)
+==========================================================================
+
+NEDEN KIRILMAZ, DARBEDE CIKMAZ VE KOLAY SOKULUR?
+- 0 derece YATAY BASKI (Lay-Flat): Alt/ust duz yuzey sayesinde destek %0, PLA+ lifleri pimin
+  boyu boyunca kesintisiz uzanir -> dik basima gore 5x yuksek kesme ve egilme dayanimi.
+- PLA+ Elastik Sinir (epsilon_max = %1.8) Hesabi: Her pimdeki esnek bacak boyu L ve kalinligi h,
+  delta_max = 2*eps*L^2 / (3*h) formuluyle hesaplandi -> yuzlerce kez tak-cikar yap, kirilmaz!
+
+3 PIMIN HER BIRI KENDI DELIGININ FIZIGINE GORE OZEL TASARLANDI:
+1) Pin_01_Canopy_Side_M3_4x.STL (4 adet + 2 yedek) -> Ust Kanopi <-> Alt Govde (4 yan delik)
+   - Arkasina el girmedigi icin 50 derece cift-egimli bilyali/detent tirnak + sapka altinda gizli
+     tirnak/tornavida cikarma olugu!
+   - 20G darbede bile cikmaz (~15 N/pim tutma, 4 pimde ~60 N), ama bakim icin disaridan sapka
+     altindaki oluktan cekince kirilmadan 'CIT!' diye cikar! (Elastik Emniyet Katsayisi: 2.6x)
+
+2) Pin_02_Pi5Plate_Corner_M3_4x.STL (4 adet + 2 yedek) -> Pi 5 Ara Rafi <-> Alt Govde (4 kose)
+   - 9.1 mm kavrama, 75 derece guclu kilit omuzu, 9.6 mm uzun esnek bacak (Elastik Emniyet: 4.8x).
+   - 30G darbede sifir oynama; sokmek icin 45 derece kose oyugundan iki ucu hafif sikip yukari it.
+
+3) Pin_03_Pi5_Board_M25_4x.STL (4 adet + 2 yedek) -> Raspberry Pi 5 PCB <-> 4 Kor Standoff
+   - Keskin dis yok! Cift yumusak oval yay bombesi (+0.07 mm/taraf elastik basinc, Emniyet: 5.1x).
+   - 4 pimde ~25 N (2.5 kgf) surtunme tutusu (30G darbede oynamaz); sokmek icin ustten sapka altindaki
+     pahli oluktan cimbizla/tirnakla duz cek -> PCB'yi zorlamadan, kirilmadan cikar!
+
+BAMBU STUDIO BASKI AYARLARI (HEPSI %100 DESTEKSIZ!):
+- Yonelim   : DUZ YATAY (alt duz yuzey tablaya yapissin -> Lay on Face). DIK BASMA!
+- Destek    : KAPALI (Support = Off).
+- Katman    : 0.12 mm (veya 0.16 mm), %100 dolgu (18 pim toplam ~1.2 gram, ~10 dk!).
+- Brim      : Outer Brim = 2-3 mm (ufak parcalar tablaya iyi tutunsun).
+- Tolerans  : Once her birinden 1'er adet X-Y contour = 0.0 mm ile basip dene; fazla sikiysa
+              sadece -0.04 mm veya -0.05 mm contour ver.

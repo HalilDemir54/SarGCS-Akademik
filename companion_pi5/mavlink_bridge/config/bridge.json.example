@@ -1,0 +1,20 @@
+{
+  "fc_uri": "serial://auto:115200",
+  "gcs_uri": "udp://192.168.1.100:14550",
+  "vision_uri": "udp://127.0.0.1:14540",
+  "extra_out_uris": [
+    "udp://100.64.0.10:14550",
+    "udp-listen://0.0.0.0:14555"
+  ],
+  "_comment_rf_serial_example": "To attach a future SiK/LoRa RF telemetry module on USB/UART, add e.g. 'serial:///dev/ttyUSB0:57600' to extra_out_uris.",
+  "vision_read_only": true,
+  "rpc_bind_host": "127.0.0.1",
+  "rpc_port": 14542,
+  "companion_sysid": 42,
+  "companion_compid": 191,
+  "enable_companion_heartbeat": true,
+  "vehicle_watchdog_ms": 3000,
+  "telemetry_max_staleness_ms": 500,
+  "duration_ms": 0,
+  "verbose": false
+}

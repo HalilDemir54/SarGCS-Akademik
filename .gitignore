@@ -1,0 +1,28 @@
+# Build & IDE artifacts
+build/
+build_*/
+dist/
+out/
+.vs/
+*.user
+*.pdb
+*.ilk
+*.obj
+*.exe
+*.dll
+
+# Local agent scratch & runtime binaries/weights
+.superpowers/
+gcs_cpp/third_party/llama/
+models/
+data/
+result.json
+**/__pycache__/
+*.pyc
+.venv/
+venv/
+*.gguf
+*.pt
+*.gcode
+cad/nerf_2axis_actuator/
+docs/*.docx

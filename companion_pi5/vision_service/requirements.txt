@@ -1,0 +1,5 @@
+ultralytics>=8.3.0
+opencv-python-headless>=4.10.0
+numpy>=1.26.0
+Pillow>=10.0.0
+# On Raspberry Pi OS 64-bit, install picamera2 via apt: sudo apt install -y python3-picamera2

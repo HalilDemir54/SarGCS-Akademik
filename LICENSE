@@ -1,0 +1,41 @@
+PROPRIETARY LICENSE — ALL RIGHTS RESERVED
+
+Copyright (c) 2026 SarGCS Project. All Rights Reserved.
+
+Notice: All source code, binary artifacts, configuration files, scripts,
+CAD designs (.SLDPRT, .SLDASM, .STEP, .STL), hardware schematics, and
+documentation contained in this repository ("the Work") are made publicly
+viewable solely for inspection and evaluation purposes.
+
+NO LICENSE OR PERMISSION IS GRANTED.
+
+Except where otherwise expressly permitted by prior written agreement
+signed by the copyright holder, you may NOT:
+
+  1. Copy, reproduce, clone for reuse, or duplicate the Work or any
+     substantial portion thereof;
+  2. Modify, adapt, translate, reverse engineer, or create derivative
+     works based upon the Work;
+  3. Publish, distribute, redistribute, transmit, mirror, sublicense,
+     lease, rent, or sell the Work or any derivative works;
+  4. Use the Work or any portion thereof for commercial, academic,
+     research, competition, or personal projects without explicit prior
+     written permission from the copyright holder;
+  5. Remove, alter, or obscure this copyright notice or license terms.
+
+Viewing this repository or creating a fork through GitHub's platform
+features strictly as required by the GitHub Terms of Service does NOT
+grant any license, right, or permission to copy, use, modify, build upon,
+or redistribute the Work outside the limited viewing functionality
+provided by GitHub.
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL
+THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING
+FROM, OUT OF, OR IN CONNECTION WITH THE WORK OR THE USE OR OTHER
+DEALINGS IN THE WORK.
+
+For licensing or permission inquiries, contact the repository owner via
+GitHub.

@@ -1,0 +1,16 @@
+[Unit]
+Description=SAR MAVLink v2 Bridge (Pixhawk <-> Pi 5 Vision & GCS)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/sar_mav_bridge --config /etc/sar-mav-bridge/bridge.json
+Restart=always
+RestartSec=2
+SupplementaryGroups=dialout
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
