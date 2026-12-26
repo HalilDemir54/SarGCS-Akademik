@@ -1,6 +1,6 @@
 # SarGCS — Arama ve Kurtarma İHA Yer Kontrol İstasyonu
 
-Arama ve kurtarma operasyonları için geliştirilmiş çok platformlu Yer Kontrol İstasyonu (YKİ), yardımcı bilgisayar (Raspberry Pi 5) köprüsü ve mekanik kanopi tasarımı.
+Arama ve kurtarma operasyonları için geliştirilmiş çok platformlu Yer Kontrol İstasyonu (YKİ), yardımcı bilgisayar (Raspberry Pi 5) köprüsü.
 
 ---
 
