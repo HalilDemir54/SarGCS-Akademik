@@ -52,7 +52,6 @@ Büyük model ağırlıkları (`.gguf`, `.pt`) ve derlenmiş `dist/` paketleri G
   sudo bash companion_pi5/setup_pi5_turnkey.sh --install-tailscale
   ```
 - **Saha Kullanım Rehberi (Router / Telefon 4.5G + Tailscale / RF):** [docs/SAHA_TAK_CALISTIR.md](docs/SAHA_TAK_CALISTIR.md)
-- **Mimari & Kalıcı Proje Notları:** [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md)
 
 ---
 
