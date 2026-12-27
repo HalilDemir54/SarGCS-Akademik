@@ -26,10 +26,6 @@ Arama ve kurtarma operasyonları için geliştirilmiş çok platformlu Yer Kontr
   - SQLite WAL **Store-and-Forward** kuyruğu (bağlantı koptuğunda tespitler kaybolmaz)
   - Çoklu `gcs_hosts` failover + **otomatik Tailscale peer keşfi**
   - Adaptif `720p @ 20–30 FPS` MJPEG canlı yayın (`/stream.mjpg`, `/status`, `/config`)
-- **`cad/F450_SAR_Canopy/`** — **Mekanik Tasarım (SolidWorks + Baskıya Hazır STL)**
-  - Çift katlı F450 kanopi (Pixhawk 2.4.8 alt kat + Pi 5 üst kat)
-  - Pi Camera Module 3 Wide titreşim sönümlemeli yuva
-  - Vidasız PLA+ uyumlu pim seti (`03_Vidasiz_Pim_Seti/`)
 
 ---
 
