@@ -1,6 +1,6 @@
 # SAR-İHA Tak-Çalıştır Saha Rehberi (SAR İHA)
 
-Bu rehber, son kullanıcının hiçbir ayar düşünmeden sistemi **router**, **eski telefon (4.5G + Tailscale)** veya **RF telemetri modülü** ile çalıştırması için hazırlanmıştır.
+Bu rehber, son kullanıcının hiçbir ayar düşünmeden sistemi **router**, **4.5G modem (4.5G + Tailscale)** veya **RF telemetri modülü** ile çalıştırması için hazırlanmıştır.
 
 ---
 
