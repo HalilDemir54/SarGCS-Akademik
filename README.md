@@ -20,7 +20,7 @@ Arama ve kurtarma operasyonları için geliştirilmiş çok platformlu Yer Kontr
   - 5 m mekânsal tekilleştirme (dedup), `SAR1` TCP çerçeveleme ve RTT saat senkronizasyonu
 - **`companion_pi5/mavlink_bridge/`** — **Raspberry Pi 5 C++20 MAVLink v2 Köprüsü**
   - Pixhawk `TELEM2` UART veya Micro-USB (`serial://auto:115200`)
-  - Tam çift yönlü çoklu bağlantı: Router Wi-Fi, Telefon 4.5G + Tailscale VPN ve opsiyonel SiK/LoRa RF seri modül desteği
+  - Tam çift yönlü çoklu bağlantı: Router Wi-Fi, 4.5G + Tailscale VPN ve opsiyonel SiK/LoRa RF seri modül desteği
 - **`companion_pi5/vision_service/`** — **Raspberry Pi 5 Python Görüntü & Store-and-Forward Servisi**
   - `Picamera2` (`720p`, manuel ∞ odak) + Ultralytics **YOLO11n** insan tespiti + ardışık kare doğrulama
   - SQLite WAL **Store-and-Forward** kuyruğu (bağlantı koptuğunda tespitler kaybolmaz)
